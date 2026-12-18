@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="24" height="24" viewBox="0 0 24 24" xml:space="preserve">
+<desc>Created with Fabric.js 6.5.3</desc>
+<defs>
+</defs>
+<g transform="matrix(1 0 0 1 12 12)"  >
+<path style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: round; stroke-dashoffset: 0; stroke-linejoin: round; stroke-miterlimit: 4; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1;"  transform=" translate(-12, -12)" d="M 1.3125 12 L 1.875 8.5313 L 3.125 5.8438 L 5.125 3.7188 L 8 2.1563 L 12 1.2813 L 14.75 1.8438 L 18.0625 3.2188 L 20.4375 5.4688 L 21.625 7.9688 L 22.6875 12 L 21.9375 16.0313 L 20.125 19.1563 L 17.25 21.2813 L 14 22.5938 L 12 22.7188 L 8.4375 21.9688 L 4.9375 20.0938 L 3.0625 18.0313 L 1.9375 15.4063 Z" stroke-linecap="round" />
+</g>
+<g transform="matrix(0.96 0 0 0.96 12 12)"  >
+<path style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"  transform=" translate(-12, -12)" d="M 12 0 C 5.373 0 0 5.373 0 12 C 0 18.627 5.373 24 12 24 C 18.627 24 24 18.627 24 12 C 24 5.373 18.627 0 12 0 Z M 12 1.846 C 17.595 1.853 22.128 6.391 22.128 11.987 C 22.128 17.588 17.588 22.128 11.987 22.128 C 6.386 22.128 1.846 17.588 1.846 11.987 C 1.846 9.187 2.981 6.652 4.816 4.817 C 6.653 2.982 9.19 1.847 11.992 1.847 L 11.999 1.847 Z M 12 4.616 C 7.608 5.39 3.692 9.44 3.692 13.846 C 5.841 10.052 7.276 9.779 7.673 9.779 C 8.07 9.779 8.279 9.985 8.279 10.442 L 8.279 16.096 C 8.279 16.799 6.913 16.684 6.461 16.615 C 8.131 19.1 12 19.385 12 19.385 L 13.846 17.539 L 15.692 18.462 C 18.606 17.128 20.307 14.272 20.307 13.847 C 19.606 14.715 18.661 15.362 17.576 15.683 L 17.537 15.693 C 17.292 15.693 16.614 15.567 16.614 15.231 L 16.614 8.538 C 16.614 7.957 17.956 6.184 18.46 5.538 C 15.128 6.411 14.162 7.932 14.162 7.932 C 14.162 7.932 13.909 7.384 12.922 7.384 C 13.423 7.857 13.76 8.498 13.844 9.216 L 13.845 9.23 L 13.845 14.884 C 13.32 15.257 12.701 15.537 12.032 15.685 L 11.998 15.691 C 11.358 15.691 11.046 15.431 11.046 14.941 C 11.046 14.451 11.075 8.307 11.075 8.307 C 11.075 8.307 10.152 8.646 10.152 6.749 C 10.152 5.8 11.998 4.614 11.998 4.614 Z" stroke-linecap="round" />
+</g>
+</svg>
